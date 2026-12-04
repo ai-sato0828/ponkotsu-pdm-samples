@@ -1,11 +1,13 @@
 package example.pdm;
 
 import org.junit.jupiter.api.Test;
+import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 import static org.hamcrest.Matchers.nullValue;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
@@ -18,6 +20,8 @@ class ShipmentResponseTest {
     void missingTrackingNumberHasNoPath() throws Exception {
         mvc.perform(get("/shipments/101"))
                 .andExpect(status().isOk())
+                .andExpect(content().contentTypeCompatibleWith(MediaType.APPLICATION_JSON))
+                .andExpect(jsonPath("$.id").value(101))
                 .andExpect(jsonPath("$.trackingNumber").doesNotHaveJsonPath());
     }
 
@@ -40,10 +44,16 @@ class ShipmentResponseTest {
     @Test
     void weakAssertionAlsoPassesForExplicitNull() throws Exception {
         mvc.perform(get("/shipments/101"))
+                .andExpect(status().isOk())
+                .andExpect(content().contentTypeCompatibleWith(MediaType.APPLICATION_JSON))
+                .andExpect(jsonPath("$.id").value(101))
                 .andExpect(jsonPath("$.trackingNumber").doesNotExist());
-        mvc.perform(get("/shipments/102"))
-                .andExpect(jsonPath("$.trackingNumber").doesNotExist());
-        assertThrows(AssertionError.class, () -> mvc.perform(get("/shipments/102"))
+        var explicitNullResponse = mvc.perform(get("/shipments/102"))
+                .andExpect(status().isOk())
+                .andExpect(content().contentTypeCompatibleWith(MediaType.APPLICATION_JSON))
+                .andExpect(jsonPath("$.id").value(102));
+        explicitNullResponse.andExpect(jsonPath("$.trackingNumber").doesNotExist());
+        assertThrows(AssertionError.class, () -> explicitNullResponse
                 .andExpect(jsonPath("$.trackingNumber").doesNotHaveJsonPath()));
     }
 }
