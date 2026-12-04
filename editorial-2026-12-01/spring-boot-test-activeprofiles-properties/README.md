@@ -8,6 +8,8 @@
 bash verify.sh
 ```
 
+このスクリプトは、比較条件を揃えるため、Mavenを起動するときだけ親プロセスから引き継いだ `SPRING_APPLICATION_JSON` を外します。通常のテスト起動で解決値が異なる場合は、JSONの中に `demo.import.limit` が含まれているか確認してください。
+
 Maven実行ファイルを指定する場合は `MVN=/path/to/mvn bash verify.sh`。依存が揃っている場合は `MAVEN_OFFLINE=1 bash verify.sh` で、オフラインでも実行できます。
 
 ## 検証結果
