@@ -25,7 +25,8 @@ expect() {
     printf '%s: %s ms (%s)\n' "$label" "$milliseconds" "$marker"
 }
 
-unset DEMO_TIMEOUT SPRING_CONFIG_LOCATION SPRING_CONFIG_ADDITIONAL_LOCATION SPRING_PROFILES_ACTIVE
+unset DEMO_TIMEOUT SPRING_CONFIG_LOCATION SPRING_CONFIG_ADDITIONAL_LOCATION \
+    SPRING_CONFIG_ADDITIONALLOCATION SPRING_PROFILES_ACTIVE
 expect jar-default 1000 inside-jar
 expect jar-local-profile 2000 inside-jar --spring.profiles.active=local
 mkdir config replacement
