@@ -1,0 +1,8 @@
+SELECT
+    o.id AS order_id,
+    COUNT(oi.id) AS item_count,
+    COALESCE(SUM(oi.quantity * oi.unit_price_yen), 0) AS total_yen
+FROM orders AS o
+LEFT JOIN order_items AS oi ON oi.order_id = o.id
+GROUP BY o.id
+ORDER BY o.id;
