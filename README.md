@@ -16,6 +16,18 @@
 
 フォーム改修の読む順は[Spring Bootのフォーム入力・バリデーション実践ガイド](https://syachiku-uz.info/spring-form-validation-guide/)を参照してください。
 
+## 症状から選ぶJava・Springの実例
+
+| 実例 | 解説記事 | 固定版サンプル |
+| --- | --- | --- |
+| 環境変数を空にすると既定値が入らない | [空文字と未設定を見分ける](https://syachiku-uz.info/spring-boot-empty-env-default-value/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/spring-boot-empty-env-default-value) |
+| `groupingBy` で分類キーが `null` だと止まる | [未設定の行を残して集計する](https://syachiku-uz.info/java-collectors-groupingby-null-key-npe/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/7ecae1ec38756b8f74fb48d0baf5ca2860d35a68/java/groupingby-null-key) |
+| Spring Boot 4で `@WebMvcTest` が見つからない | [importとテストの依存関係を直す](https://syachiku-uz.info/spring-boot-4-webmvctest-import-starter/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/spring-boot-4-webmvctest-import-starter) |
+| CSVの備考欄に改行があると件数がずれる | [引用符内の改行を含むCSVを読む](https://syachiku-uz.info/java-csv-multiline-quoted-fields/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/java-csv-multiline-quoted-fields) |
+| PATCHで送らなかった項目まで消える | [未送信・null・空文字を見分ける](https://syachiku-uz.info/spring-boot-patch-missing-null-empty/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/spring-boot-patch-missing-null-empty) |
+
+実行手順は各固定版のREADMEにあります。`groupingBy` の実例はJDK 17だけで実行できます。
+
 ## 最初の実行
 
 JDK 17とMaven 3.9系を用意してください。初回は依存ライブラリを取得するため、インターネット接続が必要です。外部DBやAPIキーは不要です。
