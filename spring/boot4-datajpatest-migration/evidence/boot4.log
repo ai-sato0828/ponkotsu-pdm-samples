@@ -1,0 +1,85 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< example.pdm:jpa-slice-boot4 >---------------------
+[INFO] Building jpa-slice-boot4 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ jpa-slice-boot4 ---
+[INFO] skip non existing resourceDirectory [temporary-directory]/boot4/src/main/resources
+[INFO] skip non existing resourceDirectory [temporary-directory]/boot4/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ jpa-slice-boot4 ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 4 source files with javac [debug parameters release 17] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ jpa-slice-boot4 ---
+[INFO] skip non existing resourceDirectory [temporary-directory]/boot4/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ jpa-slice-boot4 ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ jpa-slice-boot4 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running example.pdm.jpa.PurchaseOrderRepositoryTest
+22:51:33.738 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [example.pdm.jpa.PurchaseOrderRepositoryTest]: PurchaseOrderRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+22:51:33.942 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration example.pdm.jpa.JpaMigrationApplication for test class example.pdm.jpa.PurchaseOrderRepositoryTest
+22:51:33.946 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [example.pdm.jpa.PurchaseOrderRepositoryTest]: PurchaseOrderRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+22:51:33.980 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration example.pdm.jpa.JpaMigrationApplication for test class example.pdm.jpa.PurchaseOrderRepositoryTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v4.0.10)
+
+2026-12-07T22:51:34.393+09:00  INFO 27240 --- [           main] e.pdm.jpa.PurchaseOrderRepositoryTest    : Starting PurchaseOrderRepositoryTest using Java 17.0.8 with PID 27240 (started by [local-user] in [temporary-directory]/boot4)
+2026-12-07T22:51:34.395+09:00  INFO 27240 --- [           main] e.pdm.jpa.PurchaseOrderRepositoryTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T22:51:34.749+09:00  INFO 27240 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07T22:51:34.804+09:00  INFO 27240 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 44 ms. Found 1 JPA repository interface.
+2026-12-07T22:51:34.990+09:00  INFO 27240 --- [           main] beddedDataSourceBeanFactoryPostProcessor : Replacing 'dataSource' DataSource bean with embedded version
+2026-12-07T22:51:35.148+09:00  INFO 27240 --- [           main] o.s.j.d.e.EmbeddedDatabaseFactory        : Starting embedded database: url='jdbc:h2:mem:9e50c071-0bcf-43e3-8e42-73d6b9906b89;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-12-07T22:51:35.459+09:00  INFO 27240 --- [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-07T22:51:35.511+09:00  INFO 27240 --- [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.25.Final
+2026-12-07T22:51:35.918+09:00  INFO 27240 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07T22:51:36.007+09:00  INFO 27240 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:9e50c071-0bcf-43e3-8e42-73d6b9906b89]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: 9E50C071-0BCF-43E3-8E42-73D6B9906B89/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-07T22:51:36.628+09:00  INFO 27240 --- [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists purchase_orders cascade 
+Hibernate: create table purchase_orders (quantity integer not null, id bigint generated by default as identity, order_number varchar(255), primary key (id))
+2026-12-07T22:51:36.660+09:00  INFO 27240 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T22:51:36.809+09:00  INFO 27240 --- [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-07T22:51:36.921+09:00  INFO 27240 --- [           main] e.pdm.jpa.PurchaseOrderRepositoryTest    : Started PurchaseOrderRepositoryTest in 2.875 seconds (process running for 4.709)
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+Hibernate: insert into purchase_orders (order_number,quantity,id) values (?,?,default)
+Hibernate: select po1_0.id,po1_0.order_number,po1_0.quantity from purchase_orders po1_0 where po1_0.id=?
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.390 s -- in example.pdm.jpa.PurchaseOrderRepositoryTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.780 s
+[INFO] Finished at: 2026-12-07T22:51:38+09:00
+[INFO] ------------------------------------------------------------------------

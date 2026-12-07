@@ -1,0 +1,17 @@
+--- 1. Boot 3.5.16: old import and generic test starter ---
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+
+--- 2. Boot 4.0.10: old import with the JPA test starter ---
+[ERROR] PurchaseOrderRepositoryTest.java:[3,59] package org.springframework.boot.test.autoconfigure.orm.jpa does not exist
+  symbol: class DataJpaTest
+Expected testCompile failure verified.
+
+--- 3. Boot 4.0.10: new import but generic test starter only ---
+[ERROR] PurchaseOrderRepositoryTest.java:[3,60] package org.springframework.boot.data.jpa.test.autoconfigure does not exist
+  symbol: class DataJpaTest
+Expected testCompile failure verified.
+
+--- 4. Boot 4.0.10: new import and JPA test starter ---
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
