@@ -1,0 +1,24 @@
+JDK new feature=17 major=61; old feature=13 major=57
+javap app example.report.OrdersReportApp: major version: 57
+javap export-new.jar example.export.CsvExporter: major version: 61
+PASS old JVM, original JAR, normal route
+orders=3
+PASS old JVM, original JAR, export rejects dependency
+Exception in thread "main" java.lang.UnsupportedClassVersionError: example/export/CsvExporter has been compiled by a more recent version of the Java Runtime (class file version 61.0), this version of the Java Runtime only recognizes class file versions up to 57.0
+PASS new JVM, original JAR, export
+order_id
+A101
+A102
+A103
+javap export-compatible.jar example.export.CsvExporter: major version: 57
+PASS old JVM, compatible JAR, export
+order_id
+A101
+A102
+A103
+PASS old javac, compile-time target rejection
+error: release version 17 not supported
+PASS old JVM, absent JAR, different exception
+Exception in thread "main" java.lang.NoClassDefFoundError: example/export/CsvExporter
+Caused by: java.lang.ClassNotFoundException: example.export.CsvExporter
+PASS: 6 cases + 3 javap checks
