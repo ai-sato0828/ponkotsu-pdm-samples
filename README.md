@@ -21,6 +21,7 @@
 | 実例 | 解説記事 | 固定版サンプル |
 | --- | --- | --- |
 | 環境変数を空にすると既定値が入らない | [空文字と未設定を見分ける](https://syachiku-uz.info/spring-boot-empty-env-default-value/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/spring-boot-empty-env-default-value) |
+| 外部設定を足すとjar同梱の値が消える | [`location` と `additional-location` を7条件で比較する](https://syachiku-uz.info/spring-external-config-properties/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/c96e85b097ea201f2b76e5f000f18d99610a3182/spring/maintenance-diagnostics) |
 | `groupingBy` で分類キーが `null` だと止まる | [未設定の行を残して集計する](https://syachiku-uz.info/java-collectors-groupingby-null-key-npe/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/7ecae1ec38756b8f74fb48d0baf5ca2860d35a68/java/groupingby-null-key) |
 | Spring Boot 4で `@WebMvcTest` が見つからない | [importとテストの依存関係を直す](https://syachiku-uz.info/spring-boot-4-webmvctest-import-starter/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/spring-boot-4-webmvctest-import-starter) |
 | CSVの備考欄に改行があると件数がずれる | [引用符内の改行を含むCSVを読む](https://syachiku-uz.info/java-csv-multiline-quoted-fields/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/java-csv-multiline-quoted-fields) |
