@@ -1,0 +1,14 @@
+  map.put inputRows=2 remainingRows=1 key=A001 keptLine=3
+OK Map.putの失敗例は後の行だけが残る
+  DUPLICATE_KEY key=A001 firstLine=2 currentLine=3 saves=0
+OK 全角とNBSPの端空白で衝突したら両方の行を示して保存0回
+OK 完全一致の重複も拒否
+OK 半角・全角・NBSPが混在しても端だけ削る
+OK nullキーは拒否して保存0回
+OK 空文字キーは拒否して保存0回
+OK 許可した端空白だけのキーは空になるので保存0回
+OK 文字の内部幅が違うキーは別として保存1回
+OK 端のタブや先頭のBOMとゼロ幅スペースはこの契約では削らない
+  valid inputRows=2 savedRows=2 saves=1 keys=[A001, B002] noteUnchanged=true
+OK 備考はそのまま、正常入力は元の行順で一括保存1回
+PASS: 10 cases / Java 17.0.8
