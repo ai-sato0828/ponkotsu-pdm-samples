@@ -24,7 +24,9 @@
 | `groupingBy` で分類キーが `null` だと止まる | [未設定の行を残して集計する](https://syachiku-uz.info/java-collectors-groupingby-null-key-npe/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/7ecae1ec38756b8f74fb48d0baf5ca2860d35a68/java/groupingby-null-key) |
 | Spring Boot 4で `@WebMvcTest` が見つからない | [importとテストの依存関係を直す](https://syachiku-uz.info/spring-boot-4-webmvctest-import-starter/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/spring-boot-4-webmvctest-import-starter) |
 | CSVの備考欄に改行があると件数がずれる | [引用符内の改行を含むCSVを読む](https://syachiku-uz.info/java-csv-multiline-quoted-fields/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/java-csv-multiline-quoted-fields) |
+| UTF-8 CSVで先頭のヘッダーだけ見つからない | [先頭バイトを調べてBOMを除く](https://syachiku-uz.info/java-csv-utf8-bom-header/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/java-csv-utf8-bom-header) |
 | PATCHで送らなかった項目まで消える | [未送信・null・空文字を見分ける](https://syachiku-uz.info/spring-boot-patch-missing-null-empty/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/spring-boot-patch-missing-null-empty) |
+| MockMvcの `jsonPath` で `null` と項目なしを見分けられない | [項目の有無と値を別々に検証する](https://syachiku-uz.info/mockmvc-jsonpath-null-vs-missing/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/f5ee75957f6c996d8582adf9190e8326e6418512/editorial-2026-12-01/mockmvc-jsonpath-null-vs-missing) |
 
 実行手順は各固定版のREADMEにあります。`groupingBy` の実例はJDK 17だけで実行できます。
 
