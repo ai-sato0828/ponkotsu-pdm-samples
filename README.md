@@ -28,6 +28,7 @@
 | UTF-8 CSVで先頭のヘッダーだけ見つからない | [先頭バイトを調べてBOMを除く](https://syachiku-uz.info/java-csv-utf8-bom-header/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/java-csv-utf8-bom-header) |
 | PATCHで送らなかった項目まで消える | [未送信・null・空文字を見分ける](https://syachiku-uz.info/spring-boot-patch-missing-null-empty/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/spring-boot-patch-missing-null-empty) |
 | MockMvcの `jsonPath` で `null` と項目なしを見分けられない | [項目の有無と値を別々に検証する](https://syachiku-uz.info/mockmvc-jsonpath-null-vs-missing/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/f5ee75957f6c996d8582adf9190e8326e6418512/editorial-2026-12-01/mockmvc-jsonpath-null-vs-missing) |
+| 同じ `id` に空欄が混じり、HTTP 200でも `List` に `null` が残る | [空欄だけの場合と値が混じる場合を比べる](https://syachiku-uz.info/spring-requestparam-list-multiple-values/#requestparam-list-empty-elements) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/spring-requestparam-list-multiple-values) |
 
 実行手順は各固定版のREADMEにあります。`groupingBy` の実例はJDK 17だけで実行できます。
 
