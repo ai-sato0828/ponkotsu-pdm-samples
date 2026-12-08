@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: profile-include-demo
+---
+spring:
+  config:
+    activate:
+      on-profile: prod
+  profiles:
+    include:
+      - metrics

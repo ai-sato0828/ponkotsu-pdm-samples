@@ -1,0 +1,4 @@
+# Common file in this fixture.
+spring:
+  application:
+    name: profile-include-demo
