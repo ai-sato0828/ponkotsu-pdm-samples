@@ -13,6 +13,7 @@
 | 入力エラー後も値・選択肢・メッセージを表示する | [Thymeleafの再表示](spring/form-validation/03-thymeleaf-redisplay/) | [入力エラー後に値が消える](https://syachiku-uz.info/spring-thymeleaf-form-value-lost/) |
 | MockMvcでPOSTしたときのCSRF・認証・入力エラーを切り分ける | [MockMvcとSecurity](spring/form-validation/04-mockmvc-security/) | [MockMvcのPOSTが403・400になる](https://syachiku-uz.info/spring-mockmvc-post-403-400/) |
 | Serviceの単体テスト、mock / spy、when / doReturnを試す | [JUnit・Mockito](testing/mockito-order-lab/) | [ServiceをJUnit・Mockitoでテストする](https://syachiku-uz.info/spring-service-junit-mockito/) |
+| Spring Boot 3.5で注文受付・保存・在庫更新を試す | [注文登録APIの固定版](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/0662e4638861f5c2b3b350c9021c734705265398/editorial-2026-12-08/spring-book-sample-javaagent/spring/book-selection-check) | [注文APIの入力・応答と実行手順](https://syachiku-uz.info/spring-boot-books-practical/#sample-code-selection) |
 
 フォーム改修の読む順は[Spring Bootのフォーム入力・バリデーション実践ガイド](https://syachiku-uz.info/spring-form-validation-guide/)を参照してください。
 
@@ -23,6 +24,7 @@
 | 環境変数を空にすると既定値が入らない | [空文字と未設定を見分ける](https://syachiku-uz.info/spring-boot-empty-env-default-value/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/spring-boot-empty-env-default-value) |
 | 外部設定を足すとjar同梱の値が消える | [`location` と `additional-location` を7条件で比較する](https://syachiku-uz.info/spring-external-config-properties/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/c96e85b097ea201f2b76e5f000f18d99610a3182/spring/maintenance-diagnostics) |
 | `groupingBy` で分類キーが `null` だと止まる | [未設定の行を残して集計する](https://syachiku-uz.info/java-collectors-groupingby-null-key-npe/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/7ecae1ec38756b8f74fb48d0baf5ca2860d35a68/java/groupingby-null-key) |
+| `NaN` や `-0.0` が入ると配列の比較結果が変わる | [要素の比較・Arrays.equals・JUnitを比べる](https://syachiku-uz.info/java-array-equals-arrays-equals/#double-array-nan-signed-zero) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/f4cdd98fed304672471ab80f59ac4bc9eb845492/editorial-2026-12-08/arrays-floating-equality/sample) |
 | Spring Boot 4で `@WebMvcTest` が見つからない | [importとテストの依存関係を直す](https://syachiku-uz.info/spring-boot-4-webmvctest-import-starter/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/spring-boot-4-webmvctest-import-starter) |
 | CSVの備考欄に改行があると件数がずれる | [引用符内の改行を含むCSVを読む](https://syachiku-uz.info/java-csv-multiline-quoted-fields/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/java-csv-multiline-quoted-fields) |
 | UTF-8 CSVで先頭のヘッダーだけ見つからない | [先頭バイトを調べてBOMを除く](https://syachiku-uz.info/java-csv-utf8-bom-header/) | [固定版を開く](https://github.com/ai-sato0828/ponkotsu-pdm-samples/tree/ebf0c16165312674bc09d65bee4f809f970f2220/editorial-2026-12-01/java-csv-utf8-bom-header) |
