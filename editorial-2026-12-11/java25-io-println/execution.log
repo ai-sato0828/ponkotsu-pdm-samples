@@ -1,0 +1,89 @@
+--- JDK 17 ---
+java version "17.0.8" 2023-07-18 LTS
+Java(TM) SE Runtime Environment (build 17.0.8+9-LTS-211)
+Java HotSpot(TM) 64-Bit Server VM (build 17.0.8+9-LTS-211, mixed mode, sharing)
+javac 17.0.8
+
+--- JDK 25 ---
+openjdk version "25.0.5" 2026-10-20 LTS
+OpenJDK Runtime Environment Temurin-25.0.5+8 (build 25.0.5+8-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5+8 (build 25.0.5+8-LTS, mixed mode, sharing)
+javac 25.0.5
+
+[JDK 25, NamedIo, no explicit import]
+println=見積計算を始めます
+status=0 as expected
+
+[JDK 17, NamedIo]
+NamedIo.java:3: error: cannot find symbol
+        IO.println("見積計算を始めます");
+        ^
+  symbol:   variable IO
+  location: class NamedIo
+1 error
+failed as expected
+
+[JDK 25, NamedIo, --release 17]
+NamedIo.java:3: error: cannot find symbol
+        IO.println("見積計算を始めます");
+        ^
+  symbol:   variable IO
+  location: class NamedIo
+1 error
+failed as expected
+
+[JDK 25, NamedIo, --release 21]
+NamedIo.java:3: error: cannot find symbol
+        IO.println("見積計算を始めます");
+        ^
+  symbol:   variable IO
+  location: class NamedIo
+1 error
+failed as expected
+
+[JDK 17, NamedSystem]
+println=見積計算を始めます
+status=0 as expected
+
+[JDK 25, NamedSystem, --release 17]
+println=見積計算を始めます
+status=0 as expected
+
+[JDK 25, compact source-file mode]
+println=見積計算を始めます
+status=0 as expected
+
+[JDK 17, CompactIo]
+CompactIo.java:1: error: class, interface, enum, or record expected
+void main() {
+^
+CompactIo.java:3: error: class, interface, enum, or record expected
+}
+^
+2 errors
+failed as expected
+
+[JDK 17, CompactSystem, output change alone insufficient]
+CompactSystem.java:1: error: class, interface, enum, or record expected
+void main() {
+^
+CompactSystem.java:3: error: class, interface, enum, or record expected
+}
+^
+2 errors
+failed as expected
+
+[JDK 25, CompactSystem, --release 17]
+CompactSystem.java:1: error: implicitly declared classes are not supported in -source 17
+void main() {
+^
+  (use -source 25 or higher to enable implicitly declared classes)
+1 error
+failed as expected
+
+[JDK 17 runtime, previously compiled JDK 25 class]
+エラー: メイン・クラスNamedIoのロード中にLinkageErrorが発生しました
+	java.lang.UnsupportedClassVersionError: NamedIo has been compiled by a more recent version of the Java Runtime (class file version 69.0), this version of the Java Runtime only recognizes class file versions up to 61.0
+failed as expected
+
+All expected outcomes matched.
