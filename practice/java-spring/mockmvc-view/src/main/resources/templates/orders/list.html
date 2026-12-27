@@ -1,0 +1,3 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns:th="http://www.thymeleaf.org"><head><meta charset="UTF-8"><title>注文一覧</title></head>
+<body><h1>注文一覧</h1><ul><li th:each="order : ${orders}" th:text="${order.status()}">状態</li></ul></body></html>

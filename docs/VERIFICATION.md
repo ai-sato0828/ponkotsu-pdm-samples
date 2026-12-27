@@ -38,3 +38,22 @@ GitHubではフォルダー配置と案内文を整理しています。上記�
 初期タグと元のブログ配布ZIPは上書きしません。MIT版の利用条件は、新しい固定版に含まれる `LICENSE` を参照してください。上表の元ZIPのハッシュ値もそのまま維持します。
 
 GitHub上の現在の検証状態は[Actionsの実行結果](https://github.com/Growth-Security/ponkotsu-pdm-samples/actions/workflows/verify-samples.yml)で確認できます。自動検証は、mainへのPush、Pull Request、手動実行を対象に、Java 17で5つのサンプルを個別にテストします。上記のローカル成功数を、GitHub上での実行結果に読み替えないでください。
+
+## JavaとSpring Bootの追加実習7件
+
+2026年12月27日に[追加実習の一覧](../practice/java-spring/README.md)の各プロジェクトで `mvn -B -o test` を実行しました。実行環境はJDK 17.0.8、Maven 3.9.5です。依存ライブラリはローカルに取得済みのものを使用しました。
+
+| 実習 | ソースで成功 | 個別ZIPを展開してREADMEの変更を加えたときの失敗 | 元に戻して成功 |
+| --- | ---: | ---: | ---: |
+| [mockmvc-view](../practice/java-spring/mockmvc-view/README.md) | 5 | 2 | 5 |
+| [array-split](../practice/java-spring/array-split/README.md) | 2 | 1 | 2 |
+| [list-remove](../practice/java-spring/list-remove/README.md) | 4 | 1 | 4 |
+| [string-builder-equals](../practice/java-spring/string-builder-equals/README.md) | 3 | 1 | 3 |
+| [stream-peek](../practice/java-spring/stream-peek/README.md) | 2 | 1 | 2 |
+| [optional-empty](../practice/java-spring/optional-empty/README.md) | 3 | 1 | 3 |
+| [remove-expired](../practice/java-spring/remove-expired/README.md) | 6 | 1 | 6 |
+| 合計 | 25 | 8 | 25 |
+
+全実行でエラーとスキップは0件でした。MockMvcの実習は画面名とHTMLの2件、ほかの実習は各1件でREADMEの変更を検出しました。実ブラウザー、外部DB、GitHub Actionsでの動作は今回の確認に含めていません。
+
+[配布用ZIP](../dist/practice/)のうち、個別7件の展開内容は各実習のソース・設定・READMEと一致します。一括版 `java-spring-practice.zip` は索引READMEを加えた32ファイルが `practice/java-spring/` と一致します。一括版のSHA-256は `f2acf8e1d56ed1d409158601b61ba0da7f97815a1455d336a42dedab743389cb` です。
